@@ -1,0 +1,8 @@
+# Tested on Windows 11 with Python 3.14 and: numpy 2.5.5, opencv-python 5.1.0.95,
+# mss 10.2.0, chess 2.0.0, PyQt6 6.12.2, pytest 9.2.0
+numpy>=2.0
+opencv-python>=4.10
+mss>=10.2
+chess>=2.0,<3          # python-chess
+PyQt6>=6.7
+pytest>=8.0            # only for the tests

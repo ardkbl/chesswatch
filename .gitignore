@@ -1,0 +1,17 @@
+# Created on each PC
+.venv/
+__pycache__/
+.pytest_cache/
+config.json
+calibration/
+*.log
+*.log.*
+
+# Chess engines are chosen by the user and are not part of this project
+/stockfish/
+/engines/
+*.exe
+
+# Personal screenshots
+/*.png
+/tests/screenshots/
